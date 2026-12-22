@@ -29,6 +29,10 @@ jobs:
           CONFIG_TARGET_mediatek_filogic=y
           CONFIG_TARGET_mediatek_filogic_DEVICE_keenetic_kn-3812=y
           CONFIG_PACKAGE_luci=y
+          CONFIG_PACKAGE_curl=y
+          CONFIG_PACKAGE_jq=y
+          CONFIG_PACKAGE_hev-socks5-tunnel=y
+          CONFIG_PACKAGE_kmod-tun=y
           EOF
           make defconfig
           # stop early if the device profile was not accepted
